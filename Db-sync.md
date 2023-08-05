@@ -1,0 +1,2 @@
+Cardano's [Db-sync](https://github.com/input-output-hk/cardano-db-sync) project is mapping the on-chain data to a relational model, stored in [[PostgreSQL]].
+We then export these data to [[BigQuery]] where they can be easily analysed.
