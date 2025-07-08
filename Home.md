@@ -1,6 +1,6 @@
 Welcome to _**Cardano on BigQuery**_
 
-## Since January 1st, 2025, the dataset is now private. Please get in contact with us (bca@sbclab.net) if you would like access.
+## Since January 1st, 2025, the dataset is now private. Please get in contact with us (info@blockchain-applied.com) if you would like access.
 
 Access the project on Google's BigQuery: [blockchain-analytics-392322.cardano_mainnet](https://console.cloud.google.com/bigquery?project=iog-data-analytics&supportedpurview=project&ws=!1m4!1m3!3m2!1sblockchain-analytics-392322!2scardano_mainnet)
 
