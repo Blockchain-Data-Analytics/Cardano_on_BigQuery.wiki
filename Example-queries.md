@@ -45,7 +45,7 @@ A stake address can be in the bech32 format of `stake1...`. If we'd like to trac
 ```SQL
 SELECT * 
 FROM `cardano_mainnet.rel_stake_addr_hash` AS sa 
-JOIN `cardano_mainnet.reward` AS r ON  sa.stake_addr_hash = r.stake_addr_hash 
+JOIN `cardano_mainnet.reward_addr` AS r ON  sa.stake_addr_hash = r.stake_addr_hash 
 WHERE sa.stake_address = 'stake1...`
 ```
 
