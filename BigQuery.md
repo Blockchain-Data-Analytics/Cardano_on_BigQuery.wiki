@@ -21,7 +21,7 @@ Google BigQuery makes it easier to look up data without the need to run speciali
 
 The cost for querying data from [[BigQuery]] is paid by the user initiating the query. [[BigQuery]] charges an amount analogous to the amount of the data being transferred for the query.
 
-Currently, the cost is $5 per terabyte (TB) of data queried. Find more information on the [BigQuery pricing page](https://cloud.google.com/bigquery/pricing)🔗.
+Currently, the cost is $6.25 per terabyte (TB) of data queried. Find more information on the [BigQuery pricing page](https://cloud.google.com/bigquery/pricing)🔗.
 
 **_Note_**: the data tables in this project are divided by epoch numbers so that queries can select only the epochs they need to access, resulting in less data transfer and thus incurring less costs.
 
